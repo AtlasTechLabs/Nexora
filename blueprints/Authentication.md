@@ -24,6 +24,8 @@ User enters Date Of Birth which is also Cross reffrenced with ID
 
 User enters home Adress which is reffrenced with ID 
 
+User Enters personal Phone Number which is verified by SMS text
+
 User Scans Face (front, sides, up and down) This will help Verify that the ID is not stolen or being used fraudulently
 (If User Face Scan fails the first time they will have 2 more chances to retry before it gets locked out, IF user gets locked out they are able to contact support if they feel this was a mistake and then can do a verifcation over the phone or in a branch if branch exists)
 
@@ -38,5 +40,7 @@ If user does not pass these then user can retry up to 3 times more (total of 4 a
 
 Assuming User Passes User will then be brough to a video recording page linked to Nexora, The page will then prompt the user to allow camera and microphone audio to begin, If the user then does not allow these to be active the user will have to manually allow them in their app settings to continue. The Video Recording message should look something along the following,
 "I would like a Nexora account to be a part of the revolution of banking"
+
+Once User has received notifcation the user will then be prompted to set up a password + passkey + Face Recognition and also be given the option for 2 Step Verifcation via SMS helping secure the account more.
 
 Once User passes all verification processes the user will then be brought to thier new accounts home page see BluePrint Doc "Dashboard" For more details.
