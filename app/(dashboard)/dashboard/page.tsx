@@ -1,3 +1,5 @@
+import DashboardCard from "@/components/DashboardCard";
+
 export default function DashboardPage() {
   return (
     <div>
@@ -7,47 +9,27 @@ export default function DashboardPage() {
         Welcome back to Nexora.
       </p>
 
-      <div className="mt-8 grid gap-6 md:grid-cols-4">
-        <div className="rounded-xl bg-slate-900 p-6">
-          <h2 className="text-sm text-slate-400">
-            Total Balance
-          </h2>
+     <div className="mt-8 grid gap-6 md:grid-cols-4">
+  <DashboardCard
+    title="Total Balance"
+    value="£12,500"
+  />
 
-          <p className="mt-2 text-3xl font-bold">
-            £12,500
-          </p>
-        </div>
+  <DashboardCard
+    title="Monthly Income"
+    value="£3,200"
+  />
 
-        <div className="rounded-xl bg-slate-900 p-6">
-          <h2 className="text-sm text-slate-400">
-            Monthly Income
-          </h2>
+  <DashboardCard
+    title="Monthly Spending"
+    value="£1,850"
+  />
 
-          <p className="mt-2 text-3xl font-bold">
-            £3,200
-          </p>
-        </div>
-
-        <div className="rounded-xl bg-slate-900 p-6">
-          <h2 className="text-sm text-slate-400">
-            Monthly Spending
-          </h2>
-
-          <p className="mt-2 text-3xl font-bold">
-            £1,850
-          </p>
-        </div>
-
-        <div className="rounded-xl bg-slate-900 p-6">
-          <h2 className="text-sm text-slate-400">
-            Savings Rate
-          </h2>
-
-          <p className="mt-2 text-3xl font-bold">
-            42%
-          </p>
-        </div>
-      </div>
+  <DashboardCard
+    title="Savings Rate"
+    value="42%"
+  />
+</div>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
         <div className="rounded-xl bg-slate-900 p-6">
