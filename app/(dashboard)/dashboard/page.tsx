@@ -3,11 +3,13 @@ import DashboardCard from "@/components/DashboardCard";
 export default function DashboardPage() {
   return (
     <div>
-      <h1 className="text-5xl font-bold">Dashboard</h1>
+      <h1 className="text-5xl font-bold">
+  Good Evening
+</h1>
 
-      <p className="mt-3 text-slate-400">
-        Welcome back to Nexora.
-      </p>
+<p className="mt-3 text-slate-400">
+  Welcome back to Nexora. Here's an overview of your finances.
+</p>
 
      <div className="mt-8 grid gap-6 md:grid-cols-4">
   <DashboardCard
@@ -29,6 +31,17 @@ export default function DashboardPage() {
     title="Savings Rate"
     value="42%"
   />
+</div>
+
+<div className="mt-8 rounded-xl bg-slate-900 p-6">
+  <h2 className="text-xl font-semibold mb-3">
+    Financial Health
+  </h2>
+
+  <p className="text-slate-300">
+    You're currently saving 42% of your monthly income and are on
+    track to achieve your Emergency Fund goal within 3 months.
+  </p>
 </div>
 
      <div className="mt-8 grid gap-6 lg:grid-cols-2">

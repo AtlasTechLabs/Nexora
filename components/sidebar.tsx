@@ -17,9 +17,9 @@ export default function Sidebar() {
 
   return (
     <aside className="w-64 bg-slate-900 text-white min-h-screen p-6">
-      <h1 className="text-3xl font-bold mb-8">
-        Nexora
-      </h1>
+      <h1 className="text-3xl font-bold mb-8 text-blue-400">
+  ◇ Nexora
+     </h1>
 
       <nav className="space-y-4">
         {links.map((link) => (
